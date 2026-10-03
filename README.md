@@ -8,7 +8,7 @@ LiteLLM is not published on port 4000; only 80/443 are public.
 ## Files
 
 - `docker-compose.yml` — `litellm`, `redis`, `nginx`, `certbot`
-- `config.yaml` — proxy settings (no secrets). Response cache uses Redis (TTL 600s)
+- `config.yaml` — proxy settings (no secrets). Response cache uses Redis (TTL 600s). Search tool `firecrawl-search` calls self-hosted Firecrawl.
 - `.env.example` — copy to `.env` (never commit `.env`)
 - `nginx/nginx.conf` — HTTP (port 80 + ACME). TLS is enabled at container start only if live certs exist
 - `nginx/https.conf.template` — 443 server block

@@ -23,3 +23,12 @@ litellm_settings:
     password: os.environ/REDIS_PASSWORD
     ttl: 600
   # New virtual keys inherit these unless you override them in the UI.
+
+# Self-hosted Firecrawl. api_base is the versioned root only; LiteLLM appends /search.
+# v2: https://host/v2  ->  POST https://host/v2/search
+search_tools:
+  - search_tool_name: firecrawl-search
+    litellm_params:
+      search_provider: firecrawl
+      api_key: os.environ/FIRECRAWL_API_KEY
+      api_base: os.environ/FIRECRAWL_API_BASE
