@@ -11,7 +11,7 @@
 
 services:
   litellm:
-    image: docker.litellm.ai/berriai/litellm:1.111.1
+    image: docker.litellm.ai/berriai/litellm:1.108.21
     restart: unless-stopped
     expose:
       - "4000"
